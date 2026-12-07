@@ -1,0 +1,4 @@
+/out/
+*.class
+park_backup.txt
+corrupt_backup.txt
